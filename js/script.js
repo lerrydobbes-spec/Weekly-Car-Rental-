@@ -1,0 +1,1 @@
+const m=document.querySelector('.menu');if(m)m.addEventListener('click',()=>document.querySelector('header nav').classList.toggle('open'));const f=document.querySelector('form');if(f)f.addEventListener('submit',e=>{e.preventDefault();alert('Demo only: this form does not send or store your message.');});
